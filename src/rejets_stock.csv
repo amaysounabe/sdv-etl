@@ -1,0 +1,81 @@
+﻿fichier;cle;raison;valeurs
+stock.csv;MAG125;doublon : version plus ancienne;MAG125 | 3760595179143 | 1.0 | 2025-03-10 05:11:00
+stock.csv;MAG014;doublon : version plus ancienne;MAG014 | 3760312683939 | 68.0 | 2025-03-10 05:11:00
+stock.csv;MAG043;doublon : version plus ancienne;MAG043 | 3760818179837 | 78.0 | 2025-03-10 05:14:00
+stock.csv;MAG288;doublon : version plus ancienne;MAG288 | 3760778124700 | 75.0 | 2025-03-10 05:16:00
+stock.csv;MAG022;stock négatif;MAG022 | 3760792887247 | -10.0 | 2025-03-10 05:24:00
+stock.csv;MAG050;doublon : version plus ancienne;MAG050 | 3760968069156 | 101.0 | 2025-03-10 05:37:00
+stock.csv;MAG202;doublon : version plus ancienne;MAG202 | 3760428457622 | 35.0 | 2025-03-10 05:38:00
+stock.csv;MAG270;stock négatif;MAG270 | 3760183409409 | -14.0 | 2025-03-10 06:03:00
+stock.csv;MAG296;quantité invalide;MAG296 | 3760444378604 |  | 2025-03-10 06:06:00
+stock.csv;MAG276;stock négatif;MAG276 | 3760085162440 | -2.0 | 2025-03-10 06:10:00
+stock.csv;MAG304;quantité invalide;MAG304 | 3760439516400 |  | 2025-03-10 06:16:00
+stock.csv;MAG204;doublon : version plus ancienne;MAG204 | 3760164068366 | 19.0 | 2025-03-10 06:17:00
+stock.csv;MAG258;doublon : version plus ancienne;MAG258 | 3760529392365 | 58.0 | 2025-03-10 06:26:00
+stock.csv;MAG170;stock négatif;MAG170 | 3760675359397 | -3.0 | 2025-03-10 06:29:00
+stock.csv;MAG231;stock négatif;MAG231 | 3760776196020 | -4.0 | 2025-03-10 06:37:00
+stock.csv;MAG094;stock négatif;MAG094 | 3760436587021 | -11.0 | 2025-03-10 06:49:00
+stock.csv;MAG157;stock négatif;MAG157 | 3760462785798 | -8.0 | 2025-03-10 06:50:00
+stock.csv;MAG298;doublon : version plus ancienne;MAG298 | 3760579429813 | 94.0 | 2025-03-10 06:51:00
+stock.csv;MAG074;doublon : version plus ancienne;MAG074 | 3760363221999 | 104.0 | 2025-03-10 06:52:00
+stock.csv;MAG280;produit inconnu;MAG280 | 3760478834237 | 25.0 | 2025-03-10 07:00:00
+stock.csv;MAG951;magasin inconnu;MAG951 | 3760137303722 | 7.0 | 2025-03-10 07:00:00
+stock.csv;MAG145;produit inconnu;MAG145 | 3760197472857 | 18.0 | 2025-03-10 07:00:00
+stock.csv;MAG162;produit inconnu;MAG162 | 3760521229973 | 50.0 | 2025-03-10 07:00:00
+stock.csv;MAG069;produit inconnu;MAG069 | 3760584516928 | 19.0 | 2025-03-10 07:00:00
+stock.csv;MAG914;magasin inconnu;MAG914 | 3760928329214 | 26.0 | 2025-03-10 07:00:00
+stock.csv;MAG131;produit inconnu;MAG131 | 3760262177915 | 17.0 | 2025-03-10 07:00:00
+stock.csv;MAG320;produit inconnu;MAG320 | 3760150822484 | 50.0 | 2025-03-10 07:00:00
+stock.csv;MAG005;produit inconnu;MAG005 | 3760534428929 | 42.0 | 2025-03-10 07:00:00
+stock.csv;MAG940;magasin inconnu;MAG940 | 3760122195882 | 4.0 | 2025-03-10 07:00:00
+stock.csv;MAG045;produit inconnu;MAG045 | 3760488533892 | 52.0 | 2025-03-10 07:00:00
+stock.csv;MAG294;produit inconnu;MAG294 | 3760498044425 | 7.0 | 2025-03-10 07:00:00
+stock.csv;MAG096;produit inconnu;MAG096 | 3760525211318 | 13.0 | 2025-03-10 07:00:00
+stock.csv;MAG977;magasin inconnu;MAG977 | 3760192974684 | 45.0 | 2025-03-10 07:00:00
+stock.csv;MAG973;magasin inconnu;MAG973 | 3760975389186 | 38.0 | 2025-03-10 07:00:00
+stock.csv;MAG942;magasin inconnu;MAG942 | 3760708349081 | 18.0 | 2025-03-10 07:00:00
+stock.csv;MAG006;produit inconnu;MAG006 | 3760011773641 | 29.0 | 2025-03-10 07:00:00
+stock.csv;MAG971;magasin inconnu;MAG971 | 3760455125365 | 54.0 | 2025-03-10 07:00:00
+stock.csv;MAG323;produit inconnu;MAG323 | 3760695382887 | 38.0 | 2025-03-10 07:00:00
+stock.csv;MAG004;produit inconnu;MAG004 | 3760313028357 | 35.0 | 2025-03-10 07:00:00
+stock.csv;MAG240;produit inconnu;MAG240 | 3760883963393 | 28.0 | 2025-03-10 07:00:00
+stock.csv;MAG132;produit inconnu;MAG132 | 3760780944112 | 50.0 | 2025-03-10 07:00:00
+stock.csv;MAG238;produit inconnu;MAG238 | 3760894905085 | 15.0 | 2025-03-10 07:00:00
+stock.csv;MAG252;produit inconnu;MAG252 | 3760421484885 | 1.0 | 2025-03-10 07:00:00
+stock.csv;MAG278;produit inconnu;MAG278 | 3760891623425 | 24.0 | 2025-03-10 07:00:00
+stock.csv;MAG134;produit inconnu;MAG134 | 3760640712073 | 34.0 | 2025-03-10 07:00:00
+stock.csv;MAG076;produit inconnu;MAG076 | 3760710814485 | 8.0 | 2025-03-10 07:00:00
+stock.csv;MAG904;magasin inconnu;MAG904 | 3760229837210 | 24.0 | 2025-03-10 07:00:00
+stock.csv;MAG068;produit inconnu;MAG068 | 3760751536827 | 30.0 | 2025-03-10 07:00:00
+stock.csv;MAG231;produit inconnu;MAG231 | 3760676111185 | 13.0 | 2025-03-10 07:00:00
+stock.csv;MAG079;produit inconnu;MAG079 | 3760504601239 | 54.0 | 2025-03-10 07:00:00
+stock.csv;MAG014;produit inconnu;MAG014 | 3760239054034 | 50.0 | 2025-03-10 07:00:00
+stock.csv;MAG082;produit inconnu;MAG082 | 3760479860426 | 48.0 | 2025-03-10 07:00:00
+stock.csv;MAG117;doublon : version plus ancienne;MAG117 | 3760990517441 | 23.0 | 2025-03-10 07:00:00
+stock.csv;MAG907;magasin inconnu;MAG907 | 3760428457622 | 5.0 | 2025-03-10 07:00:00
+stock.csv;MAG260;produit inconnu;MAG260 | 3760431301035 | 53.0 | 2025-03-10 07:00:00
+stock.csv;MAG981;magasin inconnu;MAG981 | 3760850251225 | 29.0 | 2025-03-10 07:00:00
+stock.csv;MAG957;magasin inconnu;MAG957 | 3760928329214 | 24.0 | 2025-03-10 07:00:00
+stock.csv;MAG992;magasin inconnu;MAG992 | 3760446651231 | 46.0 | 2025-03-10 07:00:00
+stock.csv;MAG121;produit inconnu;MAG121 | 3760785908652 | 38.0 | 2025-03-10 07:00:00
+stock.csv;MAG205;produit inconnu;MAG205 | 3760166558087 | 46.0 | 2025-03-10 07:00:00
+stock.csv;MAG163;produit inconnu;MAG163 | 3760569000886 | 27.0 | 2025-03-10 07:00:00
+stock.csv;MAG086;produit inconnu;MAG086 | 3760520814095 | 15.0 | 2025-03-10 07:00:00
+stock.csv;MAG064;doublon : version plus ancienne;MAG064 | 3760376864237 | 19.0 | 2025-03-10 07:20:00
+stock.csv;MAG236;stock négatif;MAG236 | 3760552687254 | -2.0 | 2025-03-10 07:30:00
+stock.csv;MAG101;magasin inconnu;MAG101 | 3760728953138 | 102.0 | 2025-03-10 07:33:00
+stock.csv;MAG256;stock négatif;MAG256 | 3760911470169 | -11.0 | 2025-03-10 07:33:00
+stock.csv;MAG157;quantité invalide;MAG157 | 3760949436892 |  | 2025-03-10 07:45:00
+stock.csv;MAG009;stock négatif;MAG009 | 3760221615199 | -6.0 | 2025-03-10 07:48:00
+stock.csv;MAG191;stock négatif;MAG191 | 3760221615199 | -5.0 | 2025-03-10 07:49:00
+stock.csv;MAG101;magasin inconnu;MAG101 | 3760371951017 | 20.0 | 2025-03-10 07:49:00
+stock.csv;MAG032;quantité invalide;MAG032 | 3760048845854 |  | 2025-03-10 07:52:00
+stock.csv;MAG044;stock négatif;MAG044 | 3760404111210 | -7.0 | 2025-03-10 08:19:00
+stock.csv;MAG278;quantité invalide;MAG278 | 3760856019348 |  | 2025-03-10 08:29:00
+stock.csv;MAG136;stock négatif;MAG136 | 3760462198765 | -8.0 | 2025-03-10 08:34:00
+stock.csv;MAG138;stock négatif;MAG138 | 3760972827339 | -5.0 | 2025-03-10 08:37:00
+stock.csv;MAG156;stock négatif;MAG156 | 3760210237029 | -10.0 | 2025-03-10 08:40:00
+stock.csv;MAG072;doublon : version plus ancienne;MAG072 | 3760425249688 | 79.0 | 2025-03-10 08:45:00
+stock.csv;MAG149;doublon : version plus ancienne;MAG149 | 3760626689634 | 112.0 | 2025-03-10 08:49:00
+stock.csv;MAG062;quantité invalide;MAG062 | 3760135379279 |  | 2025-03-10 08:54:00
+stock.csv;MAG093;doublon : version plus ancienne;MAG093 | 3760444378604 | 71.0 | 2025-03-10 08:54:00

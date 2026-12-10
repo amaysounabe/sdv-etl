@@ -1,0 +1,71 @@
+﻿fichier;cle;raison;valeurs
+retours.csv;RET000255;commande inconnue;RET000255 | julie_roux_julie.roux@hotmail.com_1741448433 | wrong_size | 1741538433 | 2025-03-09 16:40:33+00:00 |  | 
+retours.csv;RET000254;commande inconnue;RET000254 | oceane_caron_oceane.caron@yahoo.fr_1741450352 | changed_mind | 1741540352 | 2025-03-09 17:12:32+00:00 |  | 
+retours.csv;RET000261;date dans le futur;RET000261 | thomas_mercier_thomas.mercier@orange.fr_1741613795 | wrong_size | 1741648638 | 2025-03-10 23:17:18+00:00 | payée | 2025-03-10 13:36:35+00:00
+retours.csv;RET000246;commande inconnue;RET000246 | julie_mathieu_julie.mathieu@yahoo.fr_1741429268 | defective | 1741519268 | 2025-03-09 11:21:08+00:00 |  | 
+retours.csv;RET000269;date dans le futur;RET000269 | samuel_girard_samuel.girard@gmail.com_1741635929 | defective | 1741650162 | 2025-03-10 23:42:42+00:00 | payée | 2025-03-10 19:45:29+00:00
+retours.csv;RET000124;commande inconnue;RET000124 | chloe_chloe.dubois@hotmail.com_1741594566 | wrong_size | 1741624050 | 2025-03-10 16:27:30+00:00 |  | 
+retours.csv;RET000299;commande annulée;RET000299 | nicolas_haddad_nicolas.haddad@hotmail.com_1741564365 | defective | 1741588296 | 2025-03-10 06:31:36+00:00 | annulée | 2025-03-09 23:52:45+00:00
+retours.csv;RET000247;commande inconnue;RET000247 | clara_morel_clara.morel@yahoo.fr_1741431667 | defective | 1741521667 | 2025-03-09 12:01:07+00:00 |  | 
+retours.csv;RET000258;commande inconnue;RET000258 | lucas_faure_lucas.faure@laposte.net_1741445907 | defective | 1741535907 | 2025-03-09 15:58:27+00:00 |  | 
+retours.csv;RET000248;commande inconnue;RET000248 | oceane_benali_oceane.benali@outlook.fr_1741468809 | defective | 1741558809 | 2025-03-09 22:20:09+00:00 |  | 
+retours.csv;RET000236;commande inconnue;RET000236 | marie-claire_roussel_marie-claire.roussel@gmail.com_1741467043 | wrong_size | 1741557043 | 2025-03-09 21:50:43+00:00 |  | 
+retours.csv;RET000045;commande inconnue;RET000045 | ines_ines.blanc@hotmail.com_1741473427 | wrong_size | 1741501775 | 2025-03-09 06:29:35+00:00 |  | 
+retours.csv;RET000276;retour en double;RET000276 | elodie_bertrand_elodie.bertrand@yahoo.fr_1741556500 | not_as_described | 1741616630 | 2025-03-10 14:23:50+00:00 | livrée | 2025-03-09 21:41:40+00:00
+retours.csv;RET000270;retour en double;RET000270 | sophie_vidal_sophie.vidal@outlook.fr_1741459364 | changed_mind | 1741507352 | 2025-03-09 08:02:32+00:00 | livrée | 2025-03-08 18:42:44+00:00
+retours.csv;RET000279;retour en double;RET000279 | nicolas_martin_nicolas.martin@gmail.com_1741435469 | defective | 1741517876 | 2025-03-09 10:57:56+00:00 | payée | 2025-03-08 12:04:29+00:00
+retours.csv;RET000239;commande inconnue;RET000239 | laura_richard_laura.richard@hotmail.com_1741501207 | changed_mind | 1741591207 | 2025-03-10 07:20:07+00:00 |  | 
+retours.csv;RET000298;commande annulée;RET000298 | jean-pierre_petit_jean-pierre.petit@yahoo.fr_1741640680 | defective | 1741647540 | 2025-03-10 22:59:00+00:00 | annulée | 2025-03-10 21:04:40+00:00
+retours.csv;RET000252;commande inconnue;RET000252 | antoine_durand_antoine.durand@laposte.net_1741458057 | wrong_size | 1741548057 | 2025-03-09 19:20:57+00:00 |  | 
+retours.csv;RET000281;retour avant la commande;RET000281 | samuel_masson_samuel.masson@gmail.com_1741559122 | changed_mind | 1741554581 | 2025-03-09 21:09:41+00:00 | expédiée | 2025-03-09 22:25:22+00:00
+retours.csv;RET000293;commande annulée;RET000293 | karim_robin_karim.robin@hotmail.com_1741543742 | defective | 1741568495 | 2025-03-10 01:01:35+00:00 | annulée | 2025-03-09 18:09:02+00:00
+retours.csv;RET000242;commande inconnue;RET000242 | marie-claire_henry_marie-claire.henry@yahoo.fr_1741494964 | changed_mind | 1741584964 | 2025-03-10 05:36:04+00:00 |  | 
+retours.csv;RET000240;commande inconnue;RET000240 | antoine_fontaine_antoine.fontaine@yahoo.fr_1741456957 | wrong_size | 1741546957 | 2025-03-09 19:02:37+00:00 |  | 
+retours.csv;RET000283;retour avant la commande;RET000283 | marie-claire_robin_marie-claire.robin@free.fr_1741562291 | changed_mind | 1741560577 | 2025-03-09 22:49:37+00:00 | expédiée | 2025-03-09 23:18:11+00:00
+retours.csv;RET000290;retour avant la commande;RET000290 | antoine_simon_antoine.simon@gmail.com_1741402853 | changed_mind | 1741399019 | 2025-03-08 01:56:59+00:00 | expédiée | 2025-03-08 03:00:53+00:00
+retours.csv;RET000244;commande inconnue;RET000244 | amelie_gauthier_amelie.gauthier@free.fr_1741502816 | wrong_size | 1741592816 | 2025-03-10 07:46:56+00:00 |  | 
+retours.csv;RET000267;retour en double;RET000267 | jean-pierre_thomas_jean-pierre.thomas@hotmail.com_1741547056 | defective | 1741647175 | 2025-03-10 22:52:55+00:00 | expédiée | 2025-03-09 19:04:16+00:00
+retours.csv;RET000263;retour en double;RET000263 | manon_garnier_manon.garnier@laposte.net_1741408502 | not_as_described | 1741454323 | 2025-03-08 17:18:43+00:00 | payée | 2025-03-08 04:35:02+00:00
+retours.csv;RET000297;commande annulée;RET000297 | amelie_mathieu_amelie.mathieu@gmail.com_1741484357 | defective | 1741531310 | 2025-03-09 14:41:50+00:00 | annulée | 2025-03-09 01:39:17+00:00
+retours.csv;RET000273;retour en double;RET000273 | lucas_muller_lucas.muller@yahoo.fr_1741576715 | wrong_size | 1741617759 | 2025-03-10 14:42:39+00:00 | payée | 2025-03-10 03:18:35+00:00
+retours.csv;RET000271;retour en double;RET000271 | alexandre_fournier_alexandre.fournier@hotmail.com_1741591609 | defective | 1741644481 | 2025-03-10 22:08:01+00:00 | payée | 2025-03-10 07:26:49+00:00
+retours.csv;RET000257;commande inconnue;RET000257 | mathieu_thomas_mathieu.thomas@yahoo.fr_1741430499 | not_as_described | 1741520499 | 2025-03-09 11:41:39+00:00 |  | 
+retours.csv;RET000295;commande annulée;RET000295 | florian_thomas_florian.thomas@laposte.net_1741583252 | defective | 1741612627 | 2025-03-10 13:17:07+00:00 | annulée | 2025-03-10 05:07:32+00:00
+retours.csv;RET000285;retour avant la commande;RET000285 | nadia_roux_nadia.roux@gmail.com_1741550582 | changed_mind | 1741548383 | 2025-03-09 19:26:23+00:00 | livrée | 2025-03-09 20:03:02+00:00
+retours.csv;RET000237;commande inconnue;RET000237 | chloe_benali_chloe.benali@hotmail.com_1741483669 | defective | 1741573669 | 2025-03-10 02:27:49+00:00 |  | 
+retours.csv;RET000266;retour en double;RET000266 | fatima_andre_fatima.andre@yahoo.fr_1741562302 | defective | 1741622190 | 2025-03-10 15:56:30+00:00 | payée | 2025-03-09 23:18:22+00:00
+retours.csv;RET000256;commande inconnue;RET000256 | fatima_robert_fatima.robert@gmail.com_1741441931 | changed_mind | 1741531931 | 2025-03-09 14:52:11+00:00 |  | 
+retours.csv;RET000284;retour avant la commande;RET000284 | nadia_girard_nadia.girard@free.fr_1741630158 | changed_mind | 1741625162 | 2025-03-10 16:46:02+00:00 | expédiée | 2025-03-10 18:09:18+00:00
+retours.csv;RET000034;commande inconnue;RET000034 | samuel_samuel.masson@gmail.com_1741559122 | wrong_size | 1741629627 | 2025-03-10 18:00:27+00:00 |  | 
+retours.csv;RET000245;commande inconnue;RET000245 | maxime_vidal_maxime.vidal@gmail.com_1741478196 | defective | 1741568196 | 2025-03-10 00:56:36+00:00 |  | 
+retours.csv;RET000280;date dans le futur;RET000280 | karim_chevalier_karim.chevalier@hotmail.com_1741640519 | not_as_described | 1741652065 | 2025-03-11 00:14:25+00:00 | payée | 2025-03-10 21:01:59+00:00
+retours.csv;RET000259;commande inconnue;RET000259 | manon_legrand_manon.legrand@laposte.net_1741478178 | defective | 1741568178 | 2025-03-10 00:56:18+00:00 |  | 
+retours.csv;RET000243;commande inconnue;RET000243 | karim_dumont_karim.dumont@laposte.net_1741496505 | wrong_size | 1741586505 | 2025-03-10 06:01:45+00:00 |  | 
+retours.csv;RET000282;retour avant la commande;RET000282 | claire_vidal_claire.vidal@free.fr_1741606667 | changed_mind | 1741604048 | 2025-03-10 10:54:08+00:00 | livrée | 2025-03-10 11:37:47+00:00
+retours.csv;RET000264;date dans le futur;RET000264 | romain_petit_romain.petit@yahoo.fr_1741602162 | defective | 1741650507 | 2025-03-10 23:48:27+00:00 | livrée | 2025-03-10 10:22:42+00:00
+retours.csv;RET000238;commande inconnue;RET000238 | pierre_guerin_pierre.guerin@free.fr_1741454122 | wrong_size | 1741544122 | 2025-03-09 18:15:22+00:00 |  | 
+retours.csv;RET000251;commande inconnue;RET000251 | nadia_girard_nadia.girard@hotmail.com_1741474142 | not_as_described | 1741564142 | 2025-03-09 23:49:02+00:00 |  | 
+retours.csv;RET000291;commande annulée;RET000291 | alexandre_garcia_alexandre.garcia@orange.fr_1741556982 | defective | 1741601910 | 2025-03-10 10:18:30+00:00 | annulée | 2025-03-09 21:49:42+00:00
+retours.csv;RET000286;retour avant la commande;RET000286 | ines_petit_ines.petit@laposte.net_1741553145 | changed_mind | 1741552913 | 2025-03-09 20:41:53+00:00 | expédiée | 2025-03-09 20:45:45+00:00
+retours.csv;RET000288;retour avant la commande;RET000288 | benoit_martinez_benoit.martinez@yahoo.fr_1741502102 | changed_mind | 1741498202 | 2025-03-09 05:30:02+00:00 | payée | 2025-03-09 06:35:02+00:00
+retours.csv;RET000241;commande inconnue;RET000241 | kevin_bonnet_kevin.bonnet@hotmail.com_1741450744 | changed_mind | 1741540744 | 2025-03-09 17:19:04+00:00 |  | 
+retours.csv;RET000296;commande annulée;RET000296 | hugo_clement_hugo.clement@hotmail.com_1741585267 | defective | 1741622814 | 2025-03-10 16:06:54+00:00 | annulée | 2025-03-10 05:41:07+00:00
+retours.csv;RET000187;commande inconnue;RET000187 | fatima_fatima.chevalier@orange.fr_1741467445 | changed_mind | 1741491230 | 2025-03-09 03:33:50+00:00 |  | 
+retours.csv;RET000260;commande inconnue;RET000260 | yanis_clement_yanis.clement@free.fr_1741441812 | changed_mind | 1741531812 | 2025-03-09 14:50:12+00:00 |  | 
+retours.csv;RET000274;retour en double;RET000274 | thomas_bernard_thomas.bernard@hotmail.com_1741563160 | wrong_size | 1741621201 | 2025-03-10 15:40:01+00:00 | payée | 2025-03-09 23:32:40+00:00
+retours.csv;RET000253;commande inconnue;RET000253 | thomas_simon_thomas.simon@gmail.com_1741461107 | wrong_size | 1741551107 | 2025-03-09 20:11:47+00:00 |  | 
+retours.csv;RET000188;commande inconnue;RET000188 | lucas_lucas.petit@free.fr_1741645488 | defective | 1741647540 | 2025-03-10 22:59:00+00:00 |  | 
+retours.csv;RET000278;date dans le futur;RET000278 | lea_bernard_lea.bernard@gmail.com_1741635150 | changed_mind | 1741649138 | 2025-03-10 23:25:38+00:00 | payée | 2025-03-10 19:32:30+00:00
+retours.csv;RET000262;retour en double;RET000262 | romain_bertrand_romain.bertrand@laposte.net_1741563460 | changed_mind | 1741600838 | 2025-03-10 10:00:38+00:00 | livrée | 2025-03-09 23:37:40+00:00
+retours.csv;RET000268;retour en double;RET000268 | maxime_legrand_maxime.legrand@outlook.fr_1741519786 | defective | 1741594442 | 2025-03-10 08:14:02+00:00 | livrée | 2025-03-09 11:29:46+00:00
+retours.csv;RET000294;commande annulée;RET000294 | marie-claire_andre_marie-claire.andre@laposte.net_1741589123 | defective | 1741634896 | 2025-03-10 19:28:16+00:00 | annulée | 2025-03-10 06:45:23+00:00
+retours.csv;RET000275;retour en double;RET000275 | ines_nguyen_ines.nguyen@gmail.com_1741540322 | defective | 1741550182 | 2025-03-09 19:56:22+00:00 | expédiée | 2025-03-09 17:12:02+00:00
+retours.csv;RET000289;retour avant la commande;RET000289 | manon_nguyen_manon.nguyen@orange.fr_1741632531 | changed_mind | 1741632344 | 2025-03-10 18:45:44+00:00 | expédiée | 2025-03-10 18:48:51+00:00
+retours.csv;RET000250;commande inconnue;RET000250 | clara_bernard_clara.bernard@outlook.fr_1741431009 | defective | 1741521009 | 2025-03-09 11:50:09+00:00 |  | 
+retours.csv;RET000265;retour en double;RET000265 | clara_roux_clara.roux@yahoo.fr_1741426158 | wrong_size | 1741453278 | 2025-03-08 17:01:18+00:00 | livrée | 2025-03-08 09:29:18+00:00
+retours.csv;RET000249;commande inconnue;RET000249 | maxime_le-gall_maxime.le-gall@hotmail.com_1741463287 | defective | 1741553287 | 2025-03-09 20:48:07+00:00 |  | 
+retours.csv;RET000292;commande annulée;RET000292 | karim_blanc_karim.blanc@hotmail.com_1741518474 | defective | 1741523285 | 2025-03-09 12:28:05+00:00 | annulée | 2025-03-09 11:07:54+00:00
+retours.csv;RET000300;commande annulée;RET000300 | anais_chevalier_anais.chevalier@outlook.fr_1741575503 | defective | 1741600173 | 2025-03-10 09:49:33+00:00 | annulée | 2025-03-10 02:58:23+00:00
+retours.csv;RET000277;retour en double;RET000277 | lea_lambert_lea.lambert@gmail.com_1741570616 | not_as_described | 1741582837 | 2025-03-10 05:00:37+00:00 | payée | 2025-03-10 01:36:56+00:00
+retours.csv;RET000287;retour avant la commande;RET000287 | alexandre_robert_alexandre.robert@orange.fr_1741594005 | changed_mind | 1741589292 | 2025-03-10 06:48:12+00:00 | payée | 2025-03-10 08:06:45+00:00
+retours.csv;RET000272;retour en double;RET000272 | amelie_lambert_amelie.lambert@laposte.net_1741486893 | defective | 1741532305 | 2025-03-09 14:58:25+00:00 | payée | 2025-03-09 02:21:33+00:00

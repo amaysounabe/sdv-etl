@@ -1,0 +1,108 @@
+﻿fichier;cle;raison;valeurs
+clients.csv;CL00758;doublon e-mail;CL00758 | Lucas | Fournier | lucas.fournier@gmail.com | 1976-05-27 00:00:00 | 2025-02-28 08:58:00 | 48 | 45-100
+clients.csv;CL00769;doublon e-mail;CL00769 | Inès | Bonnet | ines.bonnet@hotmail.com | 2000-03-16 00:00:00 | 2025-02-28 11:21:00 | 24 | 20-30
+clients.csv;CL00774;doublon e-mail;CL00774 | Amélie | Bonnet | amelie.bonnet@free.fr | 1958-03-10 00:00:00 | 2025-02-28 13:11:00 | 67 | 45-100
+clients.csv;CL00777;doublon e-mail;CL00777 | Claire | Colin | claire.colin@orange.fr | 1992-04-01 00:00:00 | 2025-02-28 18:06:00 | 32 | 30-45
+clients.csv;CL00753;doublon e-mail;CL00753 | Claire | Laurent | claire.laurent@outlook.fr | 2000-08-06 00:00:00 | 2025-02-28 18:20:00 | 24 | 20-30
+clients.csv;CL00768;doublon e-mail;CL00768 | Sophie | Colin | sophie.colin@hotmail.com | 1988-09-24 00:00:00 | 2025-03-01 01:21:00 | 36 | 30-45
+clients.csv;CL00151;doublon e-mail;CL00151 | Nadia | Durand | nadia.durand@yahoo.fr | 1973-11-15 00:00:00 | 2025-03-01 05:31:00 | 51 | 45-100
+clients.csv;CL00076;e-mail invalide;CL00076 | Jean-pierre | David | jean-pierre.davidyahoo.fr | 1995-07-21 00:00:00 | 2025-03-01 07:09:00 | 29 | 20-30
+clients.csv;CL00784;doublon e-mail;CL00784 | Clara | Faure | clara.faure@hotmail.com | 1967-04-11 00:00:00 | 2025-03-01 07:22:00 | 57 | 45-100
+clients.csv;CL00707;doublon e-mail;CL00707 | Emma | Benali | emma.benali@hotmail.com | 1981-06-23 00:00:00 | 2025-03-01 07:35:00 | 43 | 30-45
+clients.csv;CL00737;e-mail invalide;CL00737 | Julien | Bernard | julien.bernardorange.fr | 2002-12-08 00:00:00 | 2025-03-01 07:49:00 | 22 | 20-30
+clients.csv;CL00362;date de naissance invalide;CL00362 | Inès | Clement | ines.clement@orange.fr |  | 2025-03-01 08:04:00 |  | 
+clients.csv;CL00569;e-mail invalide;CL00569 | Marie-claire | Masson | marie-claire.massonoutlook.fr | 1993-12-10 00:00:00 | 2025-03-01 09:38:00 | 31 | 30-45
+clients.csv;CL00667;e-mail invalide;CL00667 | Anaïs | Robert | anais.robertlaposte.net | 1964-02-25 00:00:00 | 2025-03-01 10:24:00 | 61 | 45-100
+clients.csv;CL00113;doublon e-mail;CL00113 | Marie | Perrin | marie.perrin@yahoo.fr | 1976-04-17 00:00:00 | 2025-03-01 11:45:00 | 48 | 45-100
+clients.csv;CL00549;doublon e-mail;CL00549 | Inès | Nguyen | ines.nguyen@gmail.com | 1989-07-04 00:00:00 | 2025-03-01 13:08:00 | 35 | 30-45
+clients.csv;CL00770;doublon e-mail;CL00770 | Mathieu | Guerin | mathieu.guerin@laposte.net | 1953-11-26 00:00:00 | 2025-03-01 16:51:00 | 71 | 45-100
+clients.csv;CL00164;e-mail invalide;CL00164 | Florian | Blanc | florian.blanc@ | 1996-05-15 00:00:00 | 2025-03-01 17:00:00 | 28 | 20-30
+clients.csv;CL00776;doublon e-mail;CL00776 | Maxime | David | maxime.david@gmail.com | 1961-12-22 00:00:00 | 2025-03-01 17:26:00 | 63 | 45-100
+clients.csv;CL00782;doublon e-mail;CL00782 | Maxime | Legrand | maxime.legrand@outlook.fr | 1957-06-18 00:00:00 | 2025-03-01 17:51:00 | 67 | 45-100
+clients.csv;CL00462;doublon e-mail;CL00462 | Yanis | Moreau | yanis.moreau@hotmail.com | 2006-11-22 00:00:00 | 2025-03-01 19:17:00 | 18 | 16-20
+clients.csv;CL00291;e-mail manquant;CL00291 | Amélie | Garnier |  | 1997-09-17 00:00:00 | 2025-03-01 21:49:00 | 27 | 20-30
+clients.csv;CL00383;doublon e-mail;CL00383 | David | Nguyen | david.nguyen@laposte.net | 2002-08-02 00:00:00 | 2025-03-02 06:46:00 | 22 | 20-30
+clients.csv;CL00327;doublon e-mail;CL00327 | Fatima | Colin | fatima.colin@laposte.net | 1964-01-14 00:00:00 | 2025-03-02 08:43:00 | 61 | 45-100
+clients.csv;CL00552;e-mail manquant;CL00552 | Sarah | Vincent |  | 1992-05-07 00:00:00 | 2025-03-02 10:17:00 | 32 | 30-45
+clients.csv;CL00565;date de naissance invalide;CL00565 | Laura | Garnier | laura.garnier@gmail.com |  | 2025-03-02 13:04:00 |  | 
+clients.csv;CL00085;e-mail invalide;CL00085 | Chloé | Rousseau | chloe.rousseau@ | 1978-12-16 00:00:00 | 2025-03-02 13:24:00 | 46 | 45-100
+clients.csv;CL00640;e-mail manquant;CL00640 | Romain | Garnier |  | 2001-03-25 00:00:00 | 2025-03-02 13:39:00 | 23 | 20-30
+clients.csv;CL00762;doublon e-mail;CL00762 | Yanis | Perrin | yanis.perrin@free.fr | 1968-09-08 00:00:00 | 2025-03-02 15:58:00 | 56 | 45-100
+clients.csv;CL00746;doublon e-mail;CL00746 | Maxime | Perrin | maxime.perrin@gmail.com | 1983-03-17 00:00:00 | 2025-03-02 16:32:00 | 41 | 30-45
+clients.csv;CL00756;doublon e-mail;CL00756 | Amélie | Mathieu | amelie.mathieu@gmail.com | 1996-05-23 00:00:00 | 2025-03-02 19:56:00 | 28 | 20-30
+clients.csv;CL00775;doublon e-mail;CL00775 | Romain | Clement | romain.clement@laposte.net | 1994-01-01 00:00:00 | 2025-03-02 20:10:00 | 31 | 30-45
+clients.csv;CL00193;e-mail invalide;CL00193 | Maxime | Bertrand | maxime bertrand@outlook.fr | 1956-04-21 00:00:00 | 2025-03-02 20:24:00 | 68 | 45-100
+clients.csv;CL00323;e-mail invalide;CL00323 | Clara | Guerin | clara.guerin@ | 1992-03-11 00:00:00 | 2025-03-02 21:26:00 | 32 | 30-45
+clients.csv;CL00435;doublon e-mail;CL00435 | Julie | Rousseau | julie.rousseau@hotmail.com | 1984-11-26 00:00:00 | 2025-03-02 21:40:00 | 40 | 30-45
+clients.csv;CL00583;doublon e-mail;CL00583 | Inès | Dubois | ines.dubois@yahoo.fr | 1958-06-26 00:00:00 | 2025-03-02 22:31:00 | 66 | 45-100
+clients.csv;CL00657;âge invalide;CL00657 | Thomas | Masson | thomas.masson@laposte.net | 2015-05-14 00:00:00 | 2025-03-02 23:53:00 | 9 | 
+clients.csv;CL00191;e-mail invalide;CL00191 | Maxime | Dubois | maxime.dubois@ | 1997-08-20 00:00:00 | 2025-03-03 00:30:00 | 27 | 20-30
+clients.csv;CL00523;date de naissance invalide;CL00523 | Léa | Picard | lea.picard@free.fr |  | 2025-03-03 00:35:00 |  | 
+clients.csv;CL00476;doublon e-mail;CL00476 | Hugo | Vidal | hugo.vidal@outlook.fr | 1967-12-11 00:00:00 | 2025-03-03 03:37:00 | 57 | 45-100
+clients.csv;CL00296;date de naissance invalide;CL00296 | Sophie | Roux | sophie.roux@hotmail.com |  | 2025-03-03 07:12:00 |  | 
+clients.csv;CL00310;âge invalide;CL00310 | Nadia | Lefebvre | nadia.lefebvre@laposte.net | 1890-01-01 00:00:00 | 2025-03-03 07:12:00 | 135 | 
+clients.csv;CL00378;e-mail manquant;CL00378 | Laura | Lefebvre |  | 1965-03-17 00:00:00 | 2025-03-03 08:21:00 | 59 | 45-100
+clients.csv;CL00587;e-mail manquant;CL00587 | Lucas | Bonnet |  | 1966-08-22 00:00:00 | 2025-03-03 10:04:00 | 58 | 45-100
+clients.csv;CL00766;doublon e-mail;CL00766 | Hugo | Muller | hugo.muller@yahoo.fr | 1950-04-07 00:00:00 | 2025-03-03 14:16:00 | 74 | 45-100
+clients.csv;CL00749;doublon e-mail;CL00749 | Clara | Petit | clara.petit@free.fr | 1992-11-21 00:00:00 | 2025-03-03 14:28:00 | 32 | 30-45
+clients.csv;CL00721;doublon e-mail;CL00721 | Hugo | Lopez | hugo.lopez@yahoo.fr | 1988-11-16 00:00:00 | 2025-03-03 17:48:00 | 36 | 30-45
+clients.csv;CL00794;doublon e-mail;CL00794 | Emma | Vidal | emma.vidal@gmail.com | 1983-03-22 00:00:00 | 2025-03-04 02:24:00 | 41 | 30-45
+clients.csv;CL00778;doublon e-mail;CL00778 | Inès | Morin | ines.morin@outlook.fr | 1999-09-08 00:00:00 | 2025-03-04 02:59:00 | 25 | 20-30
+clients.csv;CL00173;âge invalide;CL00173 | Karim | Garnier | karim.garnier@yahoo.fr | 2031-06-12 00:00:00 | 2025-03-04 04:15:00 | -7 | 
+clients.csv;CL00757;doublon e-mail;CL00757 | Julie | Legrand | julie.legrand@free.fr | 1993-01-02 00:00:00 | 2025-03-04 07:10:00 | 32 | 30-45
+clients.csv;CL00741;doublon e-mail;CL00741 | Alexandre | Martinez | alexandre.martinez@gmail.com | 1978-12-07 00:00:00 | 2025-03-04 09:49:00 | 46 | 45-100
+clients.csv;CL00412;âge invalide;CL00412 | Lucas | Bernard | lucas.bernard@laposte.net | 1890-01-01 00:00:00 | 2025-03-04 10:17:00 | 135 | 
+clients.csv;CL00231;doublon e-mail;CL00231 | Manon | Leroy | manon.leroy@gmail.com | 1971-08-26 00:00:00 | 2025-03-04 10:51:00 | 53 | 45-100
+clients.csv;CL00493;doublon e-mail;CL00493 | Clara | Bonnet | clara.bonnet@yahoo.fr | 1967-06-06 00:00:00 | 2025-03-04 11:58:00 | 57 | 45-100
+clients.csv;CL00345;doublon e-mail;CL00345 | Samuel | Perrin | samuel.perrin@hotmail.com | 2002-01-03 00:00:00 | 2025-03-04 19:09:00 | 23 | 20-30
+clients.csv;CL00755;doublon e-mail;CL00755 | Léa | Blanc | lea.blanc@free.fr | 1988-09-11 00:00:00 | 2025-03-04 22:42:00 | 36 | 30-45
+clients.csv;CL00101;e-mail invalide;CL00101 | Sophie | Mathieu | sophie.mathieufree.fr | 2001-08-05 00:00:00 | 2025-03-04 22:48:00 | 23 | 20-30
+clients.csv;CL00575;doublon e-mail;CL00575 | Chloé | David | chloe.david@yahoo.fr | 1998-05-14 00:00:00 | 2025-03-05 01:02:00 | 26 | 20-30
+clients.csv;CL00771;doublon e-mail;CL00771 | Nicolas | Richard | nicolas.richard@outlook.fr | 1993-04-05 00:00:00 | 2025-03-05 01:08:00 | 31 | 30-45
+clients.csv;CL00765;doublon e-mail;CL00765 | Sarah | Blanc | sarah.blanc@gmail.com | 1972-07-14 00:00:00 | 2025-03-05 04:17:00 | 52 | 45-100
+clients.csv;CL00750;doublon e-mail;CL00750 | Clara | Bernard | clara.bernard@free.fr | 1987-11-17 00:00:00 | 2025-03-05 04:55:00 | 37 | 30-45
+clients.csv;CL00284;e-mail invalide;CL00284 | Florian | Benali | florian.benalioutlook.fr | 1958-08-23 00:00:00 | 2025-03-05 05:53:00 | 66 | 45-100
+clients.csv;CL00791;doublon e-mail;CL00791 | Sarah | Robin | sarah.robin@yahoo.fr | 1969-12-02 00:00:00 | 2025-03-05 07:23:00 | 55 | 45-100
+clients.csv;CL00354;doublon e-mail;CL00354 | Sarah | Nicolas | sarah.nicolas@hotmail.com | 1961-11-15 00:00:00 | 2025-03-05 11:51:00 | 63 | 45-100
+clients.csv;CL00790;doublon e-mail;CL00790 | Benoît | Dumont | benoit.dumont@hotmail.com | 1955-01-04 00:00:00 | 2025-03-05 15:22:00 | 70 | 45-100
+clients.csv;CL00321;doublon e-mail;CL00321 | Élodie | Simon | elodie.simon@free.fr | 1952-02-17 00:00:00 | 2025-03-05 18:08:00 | 73 | 45-100
+clients.csv;CL00374;âge invalide;CL00374 | Nicolas | Leroy | nicolas.leroy@free.fr | 2015-05-14 00:00:00 | 2025-03-05 18:30:00 | 9 | 
+clients.csv;CL00780;doublon e-mail;CL00780 | Océane | Lambert | oceane.lambert@free.fr | 2006-11-10 00:00:00 | 2025-03-05 19:51:00 | 18 | 16-20
+clients.csv;CL00799;doublon e-mail;CL00799 | Paul | Dupont | paul.dupont@free.fr | 1968-06-15 00:00:00 | 2025-03-05 20:59:00 | 56 | 45-100
+clients.csv;CL00336;âge invalide;CL00336 | David | Da silva | david.da-silva@yahoo.fr | 2031-06-12 00:00:00 | 2025-03-05 21:13:00 | -7 | 
+clients.csv;CL00372;date de naissance invalide;CL00372 | Élodie | Dupont | elodie.dupont@orange.fr |  | 2025-03-05 22:08:00 |  | 
+clients.csv;CL00627;âge invalide;CL00627 | Lucas | Dumont | lucas.dumont@gmail.com | 2015-05-14 00:00:00 | 2025-03-05 22:20:00 | 9 | 
+clients.csv;CL00379;e-mail manquant;CL00379 | Océane | Lefebvre |  | 1980-01-01 00:00:00 | 2025-03-05 22:34:00 | 45 | 45-100
+clients.csv;CL00244;e-mail invalide;CL00244 | Alexandre | Petit | alexandre.petitgmail.com | 2002-11-08 00:00:00 | 2025-03-05 22:48:00 | 22 | 20-30
+clients.csv;CL00798;doublon e-mail;CL00798 | Élodie | Haddad | elodie.haddad@laposte.net | 1954-11-14 00:00:00 | 2025-03-05 22:58:00 | 70 | 45-100
+clients.csv;CL00613;e-mail invalide;CL00613 | David | Martin | david.martingmail.com | 1980-09-26 00:00:00 | 2025-03-06 02:16:00 | 44 | 30-45
+clients.csv;CL00621;âge invalide;CL00621 | Thomas | Bernard | thomas.bernard@laposte.net | 2015-05-14 00:00:00 | 2025-03-06 03:18:00 | 9 | 
+clients.csv;CL00093;doublon e-mail;CL00093 | Anaïs | Bernard | anais.bernard@orange.fr | 1994-04-14 00:00:00 | 2025-03-06 05:26:00 | 30 | 30-45
+clients.csv;CL00019;doublon e-mail;CL00019 | Amélie | Mercier | amelie.mercier@hotmail.com | 1954-07-20 00:00:00 | 2025-03-06 06:22:00 | 70 | 45-100
+clients.csv;CL00793;doublon e-mail;CL00793 | Laura | Lambert | laura.lambert@yahoo.fr | 1973-09-13 00:00:00 | 2025-03-06 06:36:00 | 51 | 45-100
+clients.csv;CL00042;doublon e-mail;CL00042 | David | Perrin | david.perrin@free.fr | 1953-06-18 00:00:00 | 2025-03-06 09:41:00 | 71 | 45-100
+clients.csv;CL00783;doublon e-mail;CL00783 | Élodie | Simon | elodie.simon@yahoo.fr | 1965-10-18 00:00:00 | 2025-03-06 09:43:00 | 59 | 45-100
+clients.csv;CL00054;e-mail manquant;CL00054 | Clara | Morel |  | 1969-12-20 00:00:00 | 2025-03-06 10:59:00 | 55 | 45-100
+clients.csv;CL00788;doublon e-mail;CL00788 | Chloé | Morel | chloe.morel@outlook.fr | 1982-12-18 00:00:00 | 2025-03-06 15:06:00 | 42 | 30-45
+clients.csv;CL00367;e-mail invalide;CL00367 | Mathieu | Picard | mathieu.picardfree.fr | 1992-08-08 00:00:00 | 2025-03-06 16:47:00 | 32 | 30-45
+clients.csv;CL00752;doublon e-mail;CL00752 | Samuel | Caron | samuel.caron@laposte.net | 1993-10-03 00:00:00 | 2025-03-06 19:46:00 | 31 | 30-45
+clients.csv;CL00305;doublon e-mail;CL00305 | Marie-claire | Henry | marie-claire.henry@outlook.fr | 1970-02-26 00:00:00 | 2025-03-06 22:23:00 | 55 | 45-100
+clients.csv;CL00747;doublon e-mail;CL00747 | David | Fournier | david.fournier@outlook.fr | 1959-05-27 00:00:00 | 2025-03-07 09:22:00 | 65 | 45-100
+clients.csv;CL00395;âge invalide;CL00395 | Claire | Girard | claire.girard@free.fr | 1890-01-01 00:00:00 | 2025-03-07 10:07:00 | 135 | 
+clients.csv;CL00614;doublon e-mail;CL00614 | Claire | Morel | claire.morel@yahoo.fr | 1955-07-25 00:00:00 | 2025-03-07 11:47:00 | 69 | 45-100
+clients.csv;CL00767;doublon e-mail;CL00767 | Antoine | Lambert | antoine.lambert@gmail.com | 1960-07-01 00:00:00 | 2025-03-07 12:18:00 | 64 | 45-100
+clients.csv;CL00460;doublon e-mail;CL00460 | Élodie | Bertrand | elodie.bertrand@yahoo.fr | 1969-02-25 00:00:00 | 2025-03-07 12:25:00 | 56 | 45-100
+clients.csv;CL00120;âge invalide;CL00120 | Emma | Lopez | emma.lopez@laposte.net | 2015-05-14 00:00:00 | 2025-03-07 23:35:00 | 9 | 
+clients.csv;CL00561;e-mail manquant;CL00561 | Kevin | Fontaine |  | 1960-07-26 00:00:00 | 2025-03-08 00:22:00 | 64 | 45-100
+clients.csv;CL00600;doublon e-mail;CL00600 | Sarah | Caron | sarah.caron@gmail.com | 1975-09-09 00:00:00 | 2025-03-08 03:16:00 | 49 | 45-100
+clients.csv;CL00580;e-mail invalide;CL00580 | Mathieu | Dupont | mathieu dupont@orange.fr | 1990-06-27 00:00:00 | 2025-03-08 05:37:00 | 34 | 30-45
+clients.csv;CL00475;e-mail manquant;CL00475 | Yanis | Lefebvre |  | 1982-10-15 00:00:00 | 2025-03-08 07:19:00 | 42 | 30-45
+clients.csv;CL00748;doublon e-mail;CL00748 | Karim | Robin | karim.robin@orange.fr | 1961-10-13 00:00:00 | 2025-03-08 11:04:00 | 63 | 45-100
+clients.csv;CL00650;e-mail invalide;CL00650 | Laura | Michel | laura michel@gmail.com | 1961-04-12 00:00:00 | 2025-03-08 11:12:00 | 63 | 45-100
+clients.csv;CL00446;âge invalide;CL00446 | Yanis | Fournier | yanis.fournier@laposte.net | 2031-06-12 00:00:00 | 2025-03-08 21:42:00 | -7 | 
+clients.csv;CL00601;âge invalide;CL00601 | Alexandre | Fontaine | alexandre.fontaine@outlook.fr | 2031-06-12 00:00:00 | 2025-03-09 01:03:00 | -7 | 
+clients.csv;CL00773;doublon e-mail;CL00773 | Camille | Mathieu | camille.mathieu@laposte.net | 1955-02-23 00:00:00 | 2025-03-09 02:01:00 | 70 | 45-100
+clients.csv;CL00387;e-mail invalide;CL00387 | Océane | Durand | oceane durand@free.fr | 1986-03-21 00:00:00 | 2025-03-09 09:00:00 | 38 | 30-45
+clients.csv;CL00077;e-mail invalide;CL00077 | Romain | Blanc | romain.blancyahoo.fr | 1997-01-08 00:00:00 | 2025-03-09 17:08:00 | 28 | 20-30
+clients.csv;CL00302;e-mail manquant;CL00302 | Lucas | Richard |  | 1972-11-24 00:00:00 | 2025-03-09 19:37:00 | 52 | 45-100
+clients.csv;CL00227;doublon e-mail;CL00227 | Élodie | Muller | elodie.muller@outlook.fr | 1982-12-04 00:00:00 | 2025-03-09 20:22:00 | 42 | 30-45

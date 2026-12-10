@@ -1,0 +1,7 @@
+2026-12-09 16:51:22 | failed | durée 0.5s | lignes lues 2695 | lignes insérées 695
+    stores: lues 331, rejetées 15, insérées 0, mises à jour 0
+    products: lues 515, rejetées 39, insérées 0, mises à jour 0
+    customers: lues 802, rejetées 107, insérées 695, mises à jour 0
+    stock: lues 747, rejetées 80, insérées 0, mises à jour 0
+    traiter_commandes: lues 0, rejetées 0, insérées 0, mises à jour 0
+    returns: lues 300, rejetées 70, insérées 0, mises à jour 0

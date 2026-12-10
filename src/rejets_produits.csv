@@ -1,0 +1,40 @@
+﻿fichier;cle;raison;valeurs
+produits_fournisseur_a.csv;37600ABC89800;code-barres invalide;37600ABC89800 | Casquette arca gris | Kaori | Accessoires | gris | TU | 14,50 | non | 0.0 | 14.5 | 0 | 14.5 |  | A
+produits_fournisseur_a.csv;3760686950729;prix invalide;3760686950729 | Mocassins gala noir | Brisa | Chaussures | noir | 42 | 0,00 | oui | 0.1 | 0.0 | 1 | 0.0 | 42.0 | A
+produits_fournisseur_a.csv;3760540401305;taille invalide;3760540401305 | Sneakers coda blanc | Nordal | Chaussures | blanc |  | 119,99 | non | 0.0 | 119.99 | 0 | 119.99 |  | A
+produits_fournisseur_a.csv;3760644165219;taille invalide;3760644165219 | Bottines fjord bleu marine | Vestia | Chaussures | marine |  | 65,50 | non | 0.0 | 65.5 | 0 | 65.5 |  | A
+produits_fournisseur_a.csv;3760938535124;libellé manquant;3760938535124 |  | Vestia | Vêtements | noir | 38 | 42,50 | non | 0.0 | 42.5 | 0 | 42.5 | 38.0 | A
+produits_fournisseur_a.csv;3760921186456;prix invalide;3760921186456 | Portefeuille orion vert olive | Vestia | Accessoires | olive |  | 0,00 | non | 0.0 | 0.0 | 0 | 0.0 |  | A
+produits_fournisseur_a.csv;37600ABC89800;code-barres invalide;37600ABC89800 | Casquette arca gris | Kaori | Accessoires | gris | TU | 14,50 | non | 0.0 | 14.5 | 0 | 14.5 |  | A
+produits_fournisseur_a.csv;37600ABC56267;code-barres invalide;37600ABC56267 | Pantalon tailleur solis camel | Vestia | Vêtements | camel | 36 | 85,99 | oui | 0.3 | 85.99 | 1 | 60.19299999999999 | 36.0 | A
+produits_fournisseur_a.csv;3760356468943;prix invalide;3760356468943 | Jean slim jade vert olive | Vestia | Vêtements | olive | 42 | -33,00 | non | 0.0 | -33.0 | 0 | -33.0 | 42.0 | A
+produits_fournisseur_a.csv;3760209836141;taux de remise invalide;3760209836141 | Sandales haze noir | Nordal | Chaussures | noir | 45 | 137,50 | oui | 1.5 | 137.5 | 1 | -68.75 | 45.0 | A
+produits_fournisseur_a.csv;3760879766144;doublon dans le fichier;3760879766144 | Bottines tundra camel | Kaori | Chaussures | camel | 39 | 131.00 | non | 0.0 | 131.0 | 0 | 131.0 | 39.0 | A
+produits_fournisseur_a.csv;376063082164;code-barres invalide;376063082164 | Chaussettes luna gris | Brisa | Accessoires | gris |  | 56,90 | non | 0.0 | 56.9 | 0 | 56.9 |  | A
+produits_fournisseur_a.csv;3760038276200;taille invalide;3760038276200 | Pantalon chino luna bleu marine | Kaori | Vêtements | marine | NC | 32,90 | non | 0.0 | 32.9 | 0 | 32.9 |  | A
+produits_fournisseur_a.csv;3760251865014;doublon dans le fichier;3760251865014 | Montre echo rouge | Nordal | Accessoires | rouge | TU | 10,50 | non | 0.0 | 10.5 | 0 | 10.5 |  | A
+produits_fournisseur_a.csv;3760454659038;taille invalide;3760454659038 | Robe midi arca beige | Nordal | Vêtements | beige |  | 54,50 | non | 0.0 | 54.5 | 0 | 54.5 |  | A
+produits_fournisseur_a.csv;37600ABC61797;code-barres invalide;37600ABC61797 | Short pulse rouge | Kaori | Vêtements | rouge | 38 | 79,99 | non | 0.0 | 79.99 | 0 | 79.99 | 38.0 | A
+produits_fournisseur_a.csv;3760960165559;doublon dans le fichier;3760960165559 | Montre urban rouge | Brisa | Accessoires | rouge |  | 40,99 | non | 0.0 | 40.99 | 0 | 40.99 |  | A
+produits_fournisseur_a.csv;3760529265126;doublon dans le fichier;3760529265126 | Portefeuille cobalt bleu marine | Nordal | Accessoires | marine |  | 48,50 | non | 0.0 | 48.5 | 0 | 48.5 |  | A
+produits_fournisseur_a.csv;3760576013718;taille invalide;3760576013718 | Robe midi bora beige | Nordal | Vêtements | beige | NC | 31,90 | non | 0.0 | 31.9 | 0 | 31.9 |  | A
+produits_fournisseur_a.csv;3760972711003;doublon dans le fichier;3760972711003 | Robe midi vega noir | Nordal | Vêtements | noir | 36 | 22,50 | oui | 0.4 | 22.5 | 1 | 13.5 | 36.0 | A
+produits_fournisseur_a.csv;3760965128986;libellé manquant;3760965128986 |  | Kaori | Chaussures | camel | 45 | 131,00 | non | 0.0 | 131.0 | 0 | 131.0 | 45.0 | A
+produits_fournisseur_a.csv;3760538815800;doublon dans le fichier;3760538815800 | Pantalon cargo arca gris | Nordal | Vêtements | gris | 36 | 41,50 | non | 0.0 | 41.5 | 0 | 41.5 | 36.0 | A
+produits_fournisseur_a.csv;3760917257870;doublon dans le fichier;3760917257870 | Montre dune gris | Vestia | Accessoires | gris | TU | 21,99 | non | 0.0 | 21.99 | 0 | 21.99 |  | A
+produits_fournisseur_a.csv;3760117304541;doublon dans le fichier;3760117304541 | Bottines tundra camel | Kaori | Chaussures | camel | 43 | 131.00 | non | 0.0 | 131.0 | 0 | 131.0 | 43.0 | A
+produits_fournisseur_a.csv;3760674205039;doublon dans le fichier;3760674205039 | Bonnet quartz bleu marine | Brisa | Accessoires | marine | TU | 13,99 | non | 0.0 | 13.99 | 0 | 13.99 |  | A
+produits_fournisseur_a.csv;3760529697422;doublon dans le fichier;3760529697422 | Short zephyr noir | Brisa | Vêtements | noir | 44 | 57,00 | non | 0.0 | 57.0 | 0 | 57.0 | 44.0 | A
+produits_fournisseur_a.csv;3760048845854;doublon dans le fichier;3760048845854 | Gants prism blanc | Montclair | Accessoires | blanc | TU | 25,99 | non | 0.0 | 25.99 | 0 | 25.99 |  | A
+produits_fournisseur_a.csv;3760981326816;taille invalide;3760981326816 | Jupe plissée kilo rouge | Vestia | Vêtements | rouge | NC | 42,99 | non | 0.0 | 42.99 | 0 | 42.99 |  | A
+produits_fournisseur_a.csv;3760631654023;taille invalide;3760631654023 | Sandales iris rouge | Vestia | Chaussures | rouge |  | 90.90 | non | 0.0 | 90.9 | 0 | 90.9 |  | A
+produits_fournisseur_a.csv;3760897367743;libellé manquant;3760897367743 |  | Nordal | Vêtements | blanc | 34 | 70,99 | non | 0.0 | 70.99 | 0 | 70.99 | 34.0 | A
+produits_fournisseur_a.csv;3760455125365;doublon dans le fichier;3760455125365 | Bottines tundra camel | Kaori | Chaussures | camel | 38 | 131,00 | non | 0.0 | 131.0 | 0 | 131.0 | 38.0 | A
+produits_fournisseur_a.csv;3760801697942;doublon dans le fichier;3760801697942 | Jean slim delta camel | Kaori | Vêtements | camel | 40 | 60,00 | non | 0.0 | 60.0 | 0 | 60.0 | 40.0 | A
+produits_fournisseur_a.csv;3760328406119;prix invalide;3760328406119 | Ceinture tundra beige | Montclair | Accessoires | beige | TU | 0,00 | oui | 0.1 | 0.0 | 1 | 0.0 |  | A
+produits_fournisseur_a.csv;3760924581661;doublon dans le fichier;3760924581661 | Montre haze noir | Montclair | Accessoires | noir | TU | 12,90 | oui | 0.25 | 12.9 | 1 | 9.675 |  | A
+produits_fournisseur_a.csv;3760433456856;doublon dans le fichier;3760433456856 | Mocassins gala noir | Brisa | Chaussures | noir | 43 | 60,99 | oui | 0.1 | 60.99 | 1 | 54.891000000000005 | 43.0 | A
+produits_fournisseur_a.csv;3760131260649;doublon dans le fichier;3760131260649 | Sneakers arca beige | Kaori | Chaussures | beige | 45 | 128,50 | oui | 0.15 | 128.5 | 1 | 109.225 | 45.0 | A
+produits_fournisseur_a.csv;3760921186456;prix invalide;3760921186456 | Portefeuille orion vert olive | Vestia | Accessoires | olive |  | 0,00 | non | 0.0 | 0.0 | 0 | 0.0 |  | A
+produits_fournisseur_a.csv;3760800444240;taux de remise invalide;3760800444240 | Sneakers coda blanc | Nordal | Chaussures | blanc | 43 | 119,99 | oui | 1.5 | 119.99 | 1 | -59.995 | 43.0 | A
+produits_fournisseur_a.csv;37600ABC54270;code-barres invalide;37600ABC54270 | Écharpe tundra vert olive | Nordal | Accessoires | olive |  | 26,90 | non | 0.0 | 26.9 | 0 | 26.9 |  | A

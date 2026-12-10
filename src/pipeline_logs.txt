@@ -1,0 +1,221 @@
+2026-12-09 14:03:14,153 | INFO | STORES | Lues : 331 | Rejetées : 15 | Insérées : 5 | Mises à jour : 17
+2026-12-09 14:03:14,154 | WARNING | STORES | superficie invalide : 8
+2026-12-09 14:03:14,154 | WARNING | STORES | doublon : version plus ancienne : 7
+2026-12-09 14:30:25,169 | INFO | CUSTOMERS | Début du traitement
+2026-12-09 14:30:25,229 | INFO | CUSTOMERS | Lues : 802 | Rejetées : 107 | Insérées : 695 | Mises à jour : 0
+2026-12-09 14:30:25,230 | WARNING | CUSTOMERS | doublon e-mail : 62
+2026-12-09 14:30:25,230 | WARNING | CUSTOMERS | e-mail invalide : 18
+2026-12-09 14:30:25,230 | WARNING | CUSTOMERS | âge invalide : 12
+2026-12-09 14:30:25,230 | WARNING | CUSTOMERS | e-mail manquant : 10
+2026-12-09 14:30:25,230 | WARNING | CUSTOMERS | date de naissance invalide : 5
+2026-12-09 14:30:25,230 | INFO | CUSTOMERS | Fin du traitement
+2026-12-09 14:33:15,084 | INFO | CUSTOMERS | Début du traitement
+2026-12-09 14:33:15,149 | INFO | CUSTOMERS | Lues : 802 | Rejetées : 107 | Insérées : 695 | Mises à jour : 0
+2026-12-09 14:33:15,150 | WARNING | CUSTOMERS | doublon e-mail : 62
+2026-12-09 14:33:15,150 | WARNING | CUSTOMERS | e-mail invalide : 18
+2026-12-09 14:33:15,150 | WARNING | CUSTOMERS | âge invalide : 12
+2026-12-09 14:33:15,150 | WARNING | CUSTOMERS | e-mail manquant : 10
+2026-12-09 14:33:15,150 | WARNING | CUSTOMERS | date de naissance invalide : 5
+2026-12-09 14:33:15,150 | INFO | CUSTOMERS | Fin du traitement
+2026-12-09 14:33:37,071 | INFO | CUSTOMERS | Début du traitement
+2026-12-09 14:33:37,130 | INFO | CUSTOMERS | Lues : 802 | Rejetées : 107 | Insérées : 695 | Mises à jour : 0
+2026-12-09 14:33:37,131 | WARNING | CUSTOMERS | doublon e-mail : 62
+2026-12-09 14:33:37,131 | WARNING | CUSTOMERS | e-mail invalide : 18
+2026-12-09 14:33:37,131 | WARNING | CUSTOMERS | âge invalide : 12
+2026-12-09 14:33:37,131 | WARNING | CUSTOMERS | e-mail manquant : 10
+2026-12-09 14:33:37,131 | WARNING | CUSTOMERS | date de naissance invalide : 5
+2026-12-09 14:33:37,131 | INFO | CUSTOMERS | Fin du traitement
+2026-12-09 14:35:34,466 | INFO | CUSTOMERS | Début du traitement
+2026-12-09 14:35:34,529 | INFO | CUSTOMERS | Lues : 802 | Rejetées : 107 | Insérées : 695 | Mises à jour : 0
+2026-12-09 14:35:34,530 | WARNING | CUSTOMERS | doublon e-mail : 62
+2026-12-09 14:35:34,530 | WARNING | CUSTOMERS | e-mail invalide : 18
+2026-12-09 14:35:34,530 | WARNING | CUSTOMERS | âge invalide : 12
+2026-12-09 14:35:34,530 | WARNING | CUSTOMERS | e-mail manquant : 10
+2026-12-09 14:35:34,530 | WARNING | CUSTOMERS | date de naissance invalide : 5
+2026-12-09 14:35:34,530 | INFO | CUSTOMERS | Fin du traitement
+2026-12-09 14:37:53,315 | INFO | CUSTOMERS | Début du traitement
+2026-12-09 14:37:53,375 | INFO | CUSTOMERS | Lues : 802 | Rejetées : 107 | Insérées : 695 | Mises à jour : 0
+2026-12-09 14:37:53,376 | WARNING | CUSTOMERS | doublon e-mail : 62
+2026-12-09 14:37:53,376 | WARNING | CUSTOMERS | e-mail invalide : 18
+2026-12-09 14:37:53,376 | WARNING | CUSTOMERS | âge invalide : 12
+2026-12-09 14:37:53,376 | WARNING | CUSTOMERS | e-mail manquant : 10
+2026-12-09 14:37:53,376 | WARNING | CUSTOMERS | date de naissance invalide : 5
+2026-12-09 14:37:53,376 | INFO | CUSTOMERS | Fin du traitement
+2026-12-09 15:18:52,020 | INFO | PRODUCTS | Début du traitement
+2026-12-09 15:18:52,027 | ERROR | PRODUCTS | Échec du traitement
+Traceback (most recent call last):
+  File "/home/adrien/projets/etl/.venv/lib/python3.14/site-packages/pandas/core/indexes/base.py", line 3816, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 172, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 201, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7726, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7734, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'en_remise'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/adrien/projets/etl/src/module_products.py", line 119, in <module>
+    stats, rejets = traiter_produits(get_engine())
+                    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/adrien/projets/etl/src/module_products.py", line 75, in traiter_produits
+    df = lire_fournisseur_a()
+  File "/home/adrien/projets/etl/src/module_products.py", line 40, in lire_fournisseur_a
+    df_produits['en_remise'] = df_produits['en_remise'].str.strip().str.lower()
+                               ~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/adrien/projets/etl/.venv/lib/python3.14/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/home/adrien/projets/etl/.venv/lib/python3.14/site-packages/pandas/core/indexes/base.py", line 3823, in get_loc
+    raise KeyError(key) from err
+KeyError: 'en_remise'
+2026-12-09 15:23:11,166 | INFO | PRODUCTS | Début du traitement
+2026-12-09 15:23:11,312 | INFO | PRODUCTS | Lues : 515 | Rejetées : 39 | Insérées : 476 | Mises à jour : 0
+2026-12-09 15:23:11,313 | WARNING | PRODUCTS | doublon dans le fichier : 16
+2026-12-09 15:23:11,314 | WARNING | PRODUCTS | taille invalide : 7
+2026-12-09 15:23:11,314 | WARNING | PRODUCTS | code-barres invalide : 6
+2026-12-09 15:23:11,314 | WARNING | PRODUCTS | prix invalide : 5
+2026-12-09 15:23:11,314 | WARNING | PRODUCTS | libellé manquant : 3
+2026-12-09 15:23:11,314 | WARNING | PRODUCTS | taux de remise invalide : 2
+2026-12-09 15:23:11,314 | INFO | PRODUCTS | Fin du traitement
+2026-12-09 16:20:18,951 | INFO | STOCK | Début du traitement
+2026-12-09 16:20:19,022 | INFO | STOCK | Alerte envoyée | MAG008 | 1 références
+2026-12-09 16:20:19,023 | INFO | STOCK | Alerte envoyée | MAG009 | 1 références
+2026-12-09 16:20:19,023 | INFO | STOCK | Alerte envoyée | MAG011 | 1 références
+2026-12-09 16:20:19,024 | INFO | STOCK | Alerte envoyée | MAG022 | 2 références
+2026-12-09 16:20:19,025 | INFO | STOCK | Alerte envoyée | MAG030 | 1 références
+2026-12-09 16:20:19,025 | INFO | STOCK | Alerte envoyée | MAG032 | 1 références
+2026-12-09 16:20:19,026 | INFO | STOCK | Alerte envoyée | MAG044 | 1 références
+2026-12-09 16:20:19,027 | INFO | STOCK | Alerte envoyée | MAG046 | 1 références
+2026-12-09 16:20:19,028 | INFO | STOCK | Alerte envoyée | MAG056 | 1 références
+2026-12-09 16:20:19,028 | INFO | STOCK | Alerte envoyée | MAG091 | 1 références
+2026-12-09 16:20:19,029 | INFO | STOCK | Alerte envoyée | MAG094 | 1 références
+2026-12-09 16:20:19,030 | INFO | STOCK | Alerte envoyée | MAG096 | 1 références
+2026-12-09 16:20:19,030 | INFO | STOCK | Alerte envoyée | MAG097 | 1 références
+2026-12-09 16:20:19,031 | INFO | STOCK | Alerte envoyée | MAG132 | 1 références
+2026-12-09 16:20:19,031 | INFO | STOCK | Alerte envoyée | MAG136 | 1 références
+2026-12-09 16:20:19,032 | INFO | STOCK | Alerte envoyée | MAG138 | 1 références
+2026-12-09 16:20:19,032 | INFO | STOCK | Alerte envoyée | MAG139 | 1 références
+2026-12-09 16:20:19,033 | INFO | STOCK | Alerte envoyée | MAG155 | 1 références
+2026-12-09 16:20:19,033 | INFO | STOCK | Alerte envoyée | MAG156 | 1 références
+2026-12-09 16:20:19,034 | INFO | STOCK | Alerte envoyée | MAG157 | 1 références
+2026-12-09 16:20:19,034 | INFO | STOCK | Alerte envoyée | MAG161 | 1 références
+2026-12-09 16:20:19,035 | INFO | STOCK | Alerte envoyée | MAG163 | 1 références
+2026-12-09 16:20:19,035 | INFO | STOCK | Alerte envoyée | MAG170 | 1 références
+2026-12-09 16:20:19,036 | INFO | STOCK | Alerte envoyée | MAG178 | 1 références
+2026-12-09 16:20:19,036 | INFO | STOCK | Alerte envoyée | MAG191 | 1 références
+2026-12-09 16:20:19,037 | INFO | STOCK | Alerte envoyée | MAG193 | 1 références
+2026-12-09 16:20:19,038 | INFO | STOCK | Alerte envoyée | MAG198 | 1 références
+2026-12-09 16:20:19,038 | INFO | STOCK | Alerte envoyée | MAG230 | 1 références
+2026-12-09 16:20:19,039 | INFO | STOCK | Alerte envoyée | MAG231 | 1 références
+2026-12-09 16:20:19,039 | INFO | STOCK | Alerte envoyée | MAG234 | 1 références
+2026-12-09 16:20:19,040 | INFO | STOCK | Alerte envoyée | MAG236 | 1 références
+2026-12-09 16:20:19,040 | INFO | STOCK | Alerte envoyée | MAG248 | 1 références
+2026-12-09 16:20:19,041 | INFO | STOCK | Alerte envoyée | MAG249 | 1 références
+2026-12-09 16:20:19,041 | INFO | STOCK | Alerte envoyée | MAG256 | 1 références
+2026-12-09 16:20:19,042 | INFO | STOCK | Alerte envoyée | MAG270 | 1 références
+2026-12-09 16:20:19,043 | INFO | STOCK | Alerte envoyée | MAG274 | 1 références
+2026-12-09 16:20:19,044 | INFO | STOCK | Alerte envoyée | MAG278 | 1 références
+2026-12-09 16:20:19,045 | INFO | STOCK | Alerte envoyée | MAG285 | 1 références
+2026-12-09 16:20:19,045 | INFO | STOCK | Alerte envoyée | MAG308 | 1 références
+2026-12-09 16:20:19,125 | INFO | STOCK | Lues : 747 | Rejetées : 80 | Insérées : 667 | Mises à jour : 0 | Alertes envoyées : 39
+2026-12-09 16:20:19,126 | WARNING | STOCK | produit inconnu : 30
+2026-12-09 16:20:19,127 | WARNING | STOCK | doublon : version plus ancienne : 15
+2026-12-09 16:20:19,127 | WARNING | STOCK | stock négatif : 15
+2026-12-09 16:20:19,127 | WARNING | STOCK | magasin inconnu : 14
+2026-12-09 16:20:19,127 | WARNING | STOCK | quantité invalide : 6
+2026-12-09 16:20:19,127 | INFO | STOCK | Fin du traitement
+2026-12-09 16:38:48,686 | INFO | ORDERS | Début du traitement
+2026-12-09 16:38:48,844 | INFO | ORDERS | Lues : 815 | Rejetées : 107 | Insérées : 708 | Mises à jour : 0
+2026-12-09 16:38:48,845 | WARNING | ORDERS | client inconnu : 35
+2026-12-09 16:38:48,845 | WARNING | ORDERS | doublon exact : 30
+2026-12-09 16:38:48,845 | WARNING | ORDERS | produit inconnu : 15
+2026-12-09 16:38:48,845 | WARNING | ORDERS | quantité invalide : 10
+2026-12-09 16:38:48,845 | WARNING | ORDERS | numéro de commande mal formé : 6
+2026-12-09 16:38:48,845 | WARNING | ORDERS | statut inconnu : 6
+2026-12-09 16:38:48,845 | WARNING | ORDERS | date dans le futur : 5
+2026-12-09 16:38:48,845 | INFO | ORDERS | Fin du traitement
+2026-12-09 16:48:50,804 | INFO | RETURNS | Début du traitement
+2026-12-09 16:48:50,921 | INFO | RETURNS | Lues : 300 | Rejetées : 70 | Insérées : 230 | Mises à jour : 0
+2026-12-09 16:48:50,923 | WARNING | RETURNS | commande inconnue : 30
+2026-12-09 16:48:50,923 | WARNING | RETURNS | retour en double : 15
+2026-12-09 16:48:50,923 | WARNING | RETURNS | commande annulée : 10
+2026-12-09 16:48:50,923 | WARNING | RETURNS | retour avant la commande : 10
+2026-12-09 16:48:50,923 | WARNING | RETURNS | date dans le futur : 5
+2026-12-09 16:48:50,923 | INFO | RETURNS | Fin du traitement
+2026-12-09 16:51:22,428 | INFO | STORES | Lues : 331 | Rejetées : 15 | Insérées : 0 | Mises à jour : 0
+2026-12-09 16:51:22,429 | WARNING | STORES | superficie invalide : 8
+2026-12-09 16:51:22,429 | WARNING | STORES | doublon : version plus ancienne : 7
+2026-12-09 16:51:22,429 | INFO | PRODUCTS | Début du traitement
+2026-12-09 16:51:22,472 | INFO | PRODUCTS | Lues : 515 | Rejetées : 39 | Insérées : 0 | Mises à jour : 0
+2026-12-09 16:51:22,473 | WARNING | PRODUCTS | doublon dans le fichier : 16
+2026-12-09 16:51:22,473 | WARNING | PRODUCTS | taille invalide : 7
+2026-12-09 16:51:22,473 | WARNING | PRODUCTS | code-barres invalide : 6
+2026-12-09 16:51:22,473 | WARNING | PRODUCTS | prix invalide : 5
+2026-12-09 16:51:22,473 | WARNING | PRODUCTS | libellé manquant : 3
+2026-12-09 16:51:22,473 | WARNING | PRODUCTS | taux de remise invalide : 2
+2026-12-09 16:51:22,473 | INFO | PRODUCTS | Fin du traitement
+2026-12-09 16:51:22,473 | INFO | CUSTOMERS | Début du traitement
+2026-12-09 16:51:22,519 | INFO | CUSTOMERS | Lues : 802 | Rejetées : 107 | Insérées : 695 | Mises à jour : 0
+2026-12-09 16:51:22,520 | WARNING | CUSTOMERS | doublon e-mail : 62
+2026-12-09 16:51:22,520 | WARNING | CUSTOMERS | e-mail invalide : 18
+2026-12-09 16:51:22,520 | WARNING | CUSTOMERS | âge invalide : 12
+2026-12-09 16:51:22,520 | WARNING | CUSTOMERS | e-mail manquant : 10
+2026-12-09 16:51:22,520 | WARNING | CUSTOMERS | date de naissance invalide : 5
+2026-12-09 16:51:22,520 | INFO | CUSTOMERS | Fin du traitement
+2026-12-09 16:51:22,521 | INFO | STOCK | Début du traitement
+2026-12-09 16:51:22,534 | INFO | STOCK | Alerte envoyée | MAG008 | 1 références
+2026-12-09 16:51:22,535 | INFO | STOCK | Alerte envoyée | MAG009 | 1 références
+2026-12-09 16:51:22,535 | INFO | STOCK | Alerte envoyée | MAG011 | 1 références
+2026-12-09 16:51:22,535 | INFO | STOCK | Alerte envoyée | MAG022 | 2 références
+2026-12-09 16:51:22,535 | INFO | STOCK | Alerte envoyée | MAG030 | 1 références
+2026-12-09 16:51:22,536 | INFO | STOCK | Alerte envoyée | MAG032 | 1 références
+2026-12-09 16:51:22,536 | INFO | STOCK | Alerte envoyée | MAG044 | 1 références
+2026-12-09 16:51:22,536 | INFO | STOCK | Alerte envoyée | MAG046 | 1 références
+2026-12-09 16:51:22,536 | INFO | STOCK | Alerte envoyée | MAG056 | 1 références
+2026-12-09 16:51:22,537 | INFO | STOCK | Alerte envoyée | MAG091 | 1 références
+2026-12-09 16:51:22,537 | INFO | STOCK | Alerte envoyée | MAG094 | 1 références
+2026-12-09 16:51:22,537 | INFO | STOCK | Alerte envoyée | MAG096 | 1 références
+2026-12-09 16:51:22,537 | INFO | STOCK | Alerte envoyée | MAG097 | 1 références
+2026-12-09 16:51:22,538 | INFO | STOCK | Alerte envoyée | MAG132 | 1 références
+2026-12-09 16:51:22,538 | INFO | STOCK | Alerte envoyée | MAG136 | 1 références
+2026-12-09 16:51:22,538 | INFO | STOCK | Alerte envoyée | MAG138 | 1 références
+2026-12-09 16:51:22,538 | INFO | STOCK | Alerte envoyée | MAG139 | 1 références
+2026-12-09 16:51:22,539 | INFO | STOCK | Alerte envoyée | MAG155 | 1 références
+2026-12-09 16:51:22,539 | INFO | STOCK | Alerte envoyée | MAG156 | 1 références
+2026-12-09 16:51:22,539 | INFO | STOCK | Alerte envoyée | MAG157 | 1 références
+2026-12-09 16:51:22,540 | INFO | STOCK | Alerte envoyée | MAG161 | 1 références
+2026-12-09 16:51:22,540 | INFO | STOCK | Alerte envoyée | MAG163 | 1 références
+2026-12-09 16:51:22,540 | INFO | STOCK | Alerte envoyée | MAG170 | 1 références
+2026-12-09 16:51:22,540 | INFO | STOCK | Alerte envoyée | MAG178 | 1 références
+2026-12-09 16:51:22,541 | INFO | STOCK | Alerte envoyée | MAG191 | 1 références
+2026-12-09 16:51:22,541 | INFO | STOCK | Alerte envoyée | MAG193 | 1 références
+2026-12-09 16:51:22,541 | INFO | STOCK | Alerte envoyée | MAG198 | 1 références
+2026-12-09 16:51:22,541 | INFO | STOCK | Alerte envoyée | MAG230 | 1 références
+2026-12-09 16:51:22,541 | INFO | STOCK | Alerte envoyée | MAG231 | 1 références
+2026-12-09 16:51:22,542 | INFO | STOCK | Alerte envoyée | MAG234 | 1 références
+2026-12-09 16:51:22,542 | INFO | STOCK | Alerte envoyée | MAG236 | 1 références
+2026-12-09 16:51:22,542 | INFO | STOCK | Alerte envoyée | MAG248 | 1 références
+2026-12-09 16:51:22,543 | INFO | STOCK | Alerte envoyée | MAG249 | 1 références
+2026-12-09 16:51:22,543 | INFO | STOCK | Alerte envoyée | MAG256 | 1 références
+2026-12-09 16:51:22,543 | INFO | STOCK | Alerte envoyée | MAG270 | 1 références
+2026-12-09 16:51:22,543 | INFO | STOCK | Alerte envoyée | MAG274 | 1 références
+2026-12-09 16:51:22,544 | INFO | STOCK | Alerte envoyée | MAG278 | 1 références
+2026-12-09 16:51:22,544 | INFO | STOCK | Alerte envoyée | MAG285 | 1 références
+2026-12-09 16:51:22,544 | INFO | STOCK | Alerte envoyée | MAG308 | 1 références
+2026-12-09 16:51:22,576 | INFO | STOCK | Lues : 747 | Rejetées : 80 | Insérées : 0 | Mises à jour : 0 | Alertes envoyées : 39
+2026-12-09 16:51:22,577 | WARNING | STOCK | produit inconnu : 30
+2026-12-09 16:51:22,577 | WARNING | STOCK | doublon : version plus ancienne : 15
+2026-12-09 16:51:22,577 | WARNING | STOCK | stock négatif : 15
+2026-12-09 16:51:22,577 | WARNING | STOCK | magasin inconnu : 14
+2026-12-09 16:51:22,577 | WARNING | STOCK | quantité invalide : 6
+2026-12-09 16:51:22,577 | INFO | STOCK | Fin du traitement
+2026-12-09 16:51:22,577 | INFO | ORDERS | Début du traitement
+2026-12-09 16:51:22,681 | INFO | RETURNS | Début du traitement
+2026-12-09 16:51:22,709 | INFO | RETURNS | Lues : 300 | Rejetées : 70 | Insérées : 0 | Mises à jour : 0
+2026-12-09 16:51:22,710 | WARNING | RETURNS | commande inconnue : 30
+2026-12-09 16:51:22,710 | WARNING | RETURNS | retour en double : 15
+2026-12-09 16:51:22,710 | WARNING | RETURNS | commande annulée : 10
+2026-12-09 16:51:22,710 | WARNING | RETURNS | retour avant la commande : 10
+2026-12-09 16:51:22,710 | WARNING | RETURNS | date dans le futur : 5
+2026-12-09 16:51:22,710 | INFO | RETURNS | Fin du traitement
