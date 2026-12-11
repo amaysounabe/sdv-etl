@@ -1,0 +1,21 @@
+version: 2
+
+unit_tests:
+  - name: test_regles_int_clients
+    description: "Vérifie T1 (âge, tranche) et M1 (doublon d'e-mail) sur 5 clients inventés"
+    model: int_clients
+    given:
+      - input: ref('stg_clients')
+        rows:
+          - {client_id: "C1", email: "lea@mail.fr",  date_naissance_iso: "2005-03-10", date_maj: "2025-01-01"}
+          - {client_id: "C2", email: "hugo@mail.fr", date_naissance_iso: "1980-03-11", date_maj: "2025-01-02"}
+          - {client_id: "C3", email: "zoe@mail.fr",  date_naissance_iso: "1990-02-31", date_maj: "2025-01-01"}
+          - {client_id: "C4", email: "paul@mail.fr", date_naissance_iso: "1970-01-01", date_maj: "2025-01-01"}
+          - {client_id: "C5", email: "hugo@mail.fr", date_naissance_iso: "1980-03-11", date_maj: "2025-01-01"}
+    expect:
+      rows:
+        - {client_id: "C1", age: 20,   tranche_age: "20-30", raison_rejet: null}
+        - {client_id: "C2", age: 44,   tranche_age: "30-45", raison_rejet: null}
+        - {client_id: "C3", age: null, tranche_age: null,    raison_rejet: null}
+        - {client_id: "C4", age: 55,   tranche_age: "45+",   raison_rejet: null}
+        - {client_id: "C5", age: 44,   tranche_age: "30-45", raison_rejet: "doublon e-mail"}

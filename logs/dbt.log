@@ -1,0 +1,29 @@
+[0m10:30:52.147126 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x759e3a775d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x759e3c548b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x759e38f639d0>]}
+
+
+============================== 10:30:52.155762 | 4fba4362-0821-443c-9764-9f1f9c037d86 ==============================
+[0m10:30:52.155762 [info ] [MainThread]: Running with dbt=1.12.8
+[0m10:30:52.157483 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'invocation_command': 'dbt init ecommerce_dbt --skip-profile-setup', 'no_print': 'None', 'indirect_selection': 'eager', 'log_format': 'default', 'use_experimental_parser': 'False', 'introspect': 'True', 'log_cache_events': 'False', 'debug': 'False', 'log_path': 'logs', 'hints_enabled': 'True', 'write_json': 'True', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'empty': 'None', 'profiles_dir': '/home/sdvn/.dbt', 'static_parser': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'warn_error': 'None', 'quiet': 'False'}
+[0m10:30:52.183434 [info ] [MainThread]: Creating dbt configuration folder at /home/sdvn/.dbt
+[0m10:30:52.186873 [debug] [MainThread]: Starter project path: /home/sdvn/etl-lab/.venv/lib/python3.14/site-packages/dbt/include/starter_project
+[0m10:30:52.196411 [info ] [MainThread]: Your new dbt project "ecommerce_dbt" was created!
+Initialized new project in /home/sdvn/etl-lab/ecommerce_dbt/ecommerce_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:30:52.201204 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.32605356, "process_in_blocks": "48", "process_kernel_time": 0.468678, "process_mem_max_rss": "121344", "process_out_blocks": "64", "process_user_time": 4.187191}
+[0m10:30:52.202626 [debug] [MainThread]: Command `dbt init` succeeded at 10:30:52.202299 after 0.33 seconds
+[0m10:30:52.203658 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x759e3919eb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x759e391ab650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x759e38fa3240>]}
+[0m10:30:52.204825 [debug] [MainThread]: Flushing usage events
+[0m10:30:52.654281 [debug] [MainThread]: An error was encountered while trying to flush usage events

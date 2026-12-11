@@ -1,0 +1,44 @@
+version: 2
+
+models:
+  - name: dim_clients
+    columns:
+      - name: client_id
+        data_tests:
+          - unique
+          - not_null
+      - name: email
+        data_tests:
+          - unique        # M1 : un e-mail = un client
+          - not_null
+      - name: age
+        data_tests:
+          - not_null
+      - name: tranche_age
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['moins de 20', '20-30', '30-45', '45+']
+
+  - name: fct_commandes
+    columns:
+      - name: numero_commande
+        data_tests:
+          - unique        # une commande n'apparaît qu'une fois
+          - not_null
+      - name: client_id
+        data_tests:
+          - relationships:   # M2 : chaque commande a un client connu
+              arguments:
+                to: ref('dim_clients')
+                field: client_id
+      - name: date_commande
+        data_tests:
+          - not_null
+      - name: statut
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['PLACED', 'PAID', 'SHIPPED', 'DELIVERED', 'CANCELLED']
+              config:
+                severity: warn
